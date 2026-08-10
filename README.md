@@ -9,3 +9,8 @@ This repository is for practicing GitHub workflows.
 - Git and GitHub
 - C++
 - Data Structures
+## Goals
+
+- Practice Git and GitHub
+- Learn better collaboration workflows
+- Build consistent coding habits
